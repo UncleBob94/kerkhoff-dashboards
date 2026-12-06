@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:05:30.481Z",
+  "generated_at": "2026-12-06T02:56:36.700Z",
   "records": [
     {
       "status": "In Progress",
@@ -62,26 +62,6 @@
       "weekOf": "2026-11-29"
     },
     {
-      "status": "Not Met",
-      "weekOf": "2026-11-29"
-    },
-    {
-      "status": "In Progress",
-      "weekOf": "2026-11-29"
-    },
-    {
-      "status": "Not Met",
-      "weekOf": "2026-11-29"
-    },
-    {
-      "status": "Met",
-      "weekOf": "2026-11-29"
-    },
-    {
-      "status": "Met",
-      "weekOf": "2026-11-29"
-    },
-    {
       "status": "Met",
       "weekOf": "2026-11-29"
     },
@@ -102,7 +82,27 @@
       "weekOf": "2026-11-29"
     },
     {
-      "status": "In Progress",
+      "status": "Met",
+      "weekOf": "2026-11-29"
+    },
+    {
+      "status": "Met",
+      "weekOf": "2026-11-29"
+    },
+    {
+      "status": "Not Met",
+      "weekOf": "2026-11-29"
+    },
+    {
+      "status": "Met",
+      "weekOf": "2026-11-29"
+    },
+    {
+      "status": "Met",
+      "weekOf": "2026-11-29"
+    },
+    {
+      "status": "Not Met",
       "weekOf": "2026-11-29"
     },
     {
