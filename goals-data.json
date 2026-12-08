@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:55:18.949Z",
+  "generated_at": "2026-12-08T00:17:37.924Z",
   "records": [
     {
       "status": "In Progress",
@@ -102,16 +102,20 @@
       "weekOf": "2026-12-06"
     },
     {
-      "status": "Met",
-      "weekOf": "2026-11-29"
-    },
-    {
-      "status": "Met",
-      "weekOf": "2026-11-29"
+      "status": "In Progress",
+      "weekOf": "2026-12-06"
     },
     {
       "status": "In Progress",
       "weekOf": "2026-12-06"
+    },
+    {
+      "status": "Met",
+      "weekOf": "2026-11-29"
+    },
+    {
+      "status": "Met",
+      "weekOf": "2026-11-29"
     },
     {
       "status": "Met",
