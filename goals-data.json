@@ -1,19 +1,11 @@
 {
-  "generated_at": "2026-12-18T22:36:31.734Z",
+  "generated_at": "2026-12-19T01:51:32.074Z",
   "records": [
     {
       "status": "In Progress",
       "weekOf": "2026-12-20"
     },
     {
-      "status": "In Progress",
-      "weekOf": "2026-12-13"
-    },
-    {
-      "status": "Not Met",
-      "weekOf": "2026-12-13"
-    },
-    {
       "status": "Met",
       "weekOf": "2026-12-13"
     },
@@ -22,6 +14,14 @@
       "weekOf": "2026-12-13"
     },
     {
+      "status": "Met",
+      "weekOf": "2026-12-13"
+    },
+    {
+      "status": "Not Met",
+      "weekOf": "2026-12-13"
+    },
+    {
       "status": "In Progress",
       "weekOf": "2026-12-13"
     },
@@ -38,7 +38,7 @@
       "weekOf": "2026-12-13"
     },
     {
-      "status": "In Progress",
+      "status": "Not Met",
       "weekOf": "2026-12-13"
     },
     {
